@@ -1,0 +1,7 @@
+[
+null,
+{"id":1,"animationId":0,"consumable":false,"damage":{"critical":false,"elementId":0,"formula":"0","type":0,"variance":20},"description":"The thing you are looking into right now","effects":[],"hitType":0,"iconIndex":1,"itypeId":1,"name":"Backpack","note":"","occasion":0,"price":0,"repeats":1,"scope":0,"speed":0,"successRate":100,"tpGain":0},
+{"id":2,"animationId":41,"consumable":false,"damage":{"critical":false,"elementId":0,"formula":"0","type":0,"variance":20},"description":"","effects":[],"hitType":0,"iconIndex":1,"itypeId":1,"name":"Crowbar","note":"","occasion":0,"price":0,"repeats":1,"scope":0,"speed":0,"successRate":100,"tpGain":0},
+{"id":3,"animationId":0,"consumable":true,"damage":{"critical":false,"elementId":0,"formula":"0","type":0,"variance":20},"description":"Heals 10 HP","effects":[{"code":11,"dataId":0,"value1":0,"value2":10}],"hitType":0,"iconIndex":0,"itypeId":1,"name":"Apple","note":"","occasion":0,"price":0,"repeats":1,"scope":0,"speed":0,"successRate":100,"tpGain":0},
+{"id":4,"animationId":49,"consumable":true,"damage":{"critical":false,"elementId":0,"formula":"b.mhp / 2","type":0,"variance":20},"description":"Heals 20% of HP","effects":[{"code":11,"dataId":0,"value1":0.2,"value2":0}],"hitType":0,"iconIndex":0,"itypeId":1,"name":"Ham","note":"","occasion":0,"price":0,"repeats":1,"scope":0,"speed":0,"successRate":100,"tpGain":0}
+]
